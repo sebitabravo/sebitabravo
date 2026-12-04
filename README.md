@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->💎 Dragon Pulse en la base de datos — 03/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->🥋 Cada bug es un entrenamiento — 04/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
