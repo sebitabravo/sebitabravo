@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->🥋 Cada bug es un entrenamiento — 04/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->🌙 Meditando sobre arquitectura de software — 05/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
