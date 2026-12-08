@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->⚡ Canalizando aura en Django — 06/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->💎 Refactorizando con poder aura — 08/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
