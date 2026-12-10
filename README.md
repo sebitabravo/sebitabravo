@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->💎 Meteor Mash en el refactor — 08/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->⚡ Entrenando con TypeScript hoy — 10/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
