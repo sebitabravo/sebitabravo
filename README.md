@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->🔥 Modo Mega Evolución activado — 12/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->🥋 Cada bug es un entrenamiento — 13/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
