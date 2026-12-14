@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->🥋 Cada bug es un entrenamiento — 13/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->⚡ Entrenando con TypeScript hoy — 14/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
