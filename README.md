@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->🔮 Bone Rush contra los memory leaks — 15/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->💎 Dragon Pulse en la base de datos — 16/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
