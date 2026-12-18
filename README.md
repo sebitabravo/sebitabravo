@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->⚡ Canalizando aura en Django — 17/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->🔍 Aura detectada: nuevo feature incoming — 18/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
