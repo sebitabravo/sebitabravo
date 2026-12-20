@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <em><!-- AURA:START -->💎 Refactorizando con poder aura — 19/12/2026<!-- AURA:END --></em>
+  <em><!-- AURA:START -->🥋 Cada bug es un entrenamiento — 20/12/2026<!-- AURA:END --></em>
 </p>
 
 <!-- Redes sociales -->
