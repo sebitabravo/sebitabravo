@@ -8,7 +8,7 @@
 Construyo plataformas web completas, del modelo de datos al despliegue. Último año de Ingeniería en Informática en INACAP.
 Disponible para trabajar.
 
-[sebita.dev](https://sebita.dev) · [cv](https://sebita.dev/cv/Sebastian_Bravo_CV.pdf) · [linkedin](https://linkedin.com/in/sebitabravo) · [correo](mailto:sebitabravocontacto@gmail.com)
+[sebita.dev](https://sebita.dev) · [cv](https://sebita.dev/cv/Sebastian_Bravo_CV_ES.pdf) · [linkedin](https://linkedin.com/in/sebitabravo) · [correo](mailto:sebitabravocontacto@gmail.com)
 
 <img src="assets/lucario.gif" width="160" alt="Riolu y Lucario entrenando, animación en píxeles">
 
