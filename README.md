@@ -12,7 +12,7 @@ Disponible para trabajar.
 
 <img src="assets/lucario.gif" width="160" alt="Riolu y Lucario entrenando, animación en píxeles">
 
-<sub><!-- AURA:START -->💎 Dragon Pulse en la base de datos — 21/12/2026<!-- AURA:END --></sub>
+<sub><!-- AURA:START -->💎 Meteor Mash en el refactor — 22/12/2026<!-- AURA:END --></sub>
 
 ### proyectos
 
