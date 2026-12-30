@@ -22,6 +22,6 @@ Trabajo con TypeScript, React, Astro, Next.js, Python, FastAPI, Django y Postgre
 
 <img src="assets/lucario.gif" width="160" alt="Riolu y Lucario entrenando en píxeles">
 
-<sub><!-- AURA:START -->🌊 Detectando aura en las APIs — 29/12/2026<!-- AURA:END --></sub>
+<sub><!-- AURA:START -->🥋 Aurareading el codebase completo — 30/12/2026<!-- AURA:END --></sub>
 
 </details>
